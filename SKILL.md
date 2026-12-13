@@ -1,10 +1,10 @@
 ---
 name: ai-workflow
-description: Guides AI-assisted software projects through structured requirement discovery and implementation using Matt Pocock's workflow methodology. Use when starting new projects to ensure clear requirements, shared understanding, and proper implementation before coding. Use when NOT when requirements are already well-defined, the solution approach is clear, or when working on routine maintenance tasks.
+description: Guides AI-assisted software projects through structured requirement discovery and implementation using a proven 6-phase workflow methodology. Use when starting new projects to ensure clear requirements, shared understanding, and proper implementation before coding. Use when NOT when requirements are already well-defined, the solution approach is clear, or when working on routine maintenance tasks.
 license: MIT
 compatibility: opencode
 metadata:
-  author: https://github.com/mattpocock
+  author: https://github.com/pakundur
   version: "1.0.0"
   domain: workflow
   triggers: ai-development, workflow, requirements, specification, code-review, implementation
@@ -20,19 +20,19 @@ Expert guidance for AI-assisted software development using structured workflows 
 
 ## Core Methodology
 
-This skill implements Matt Pocock's AI development workflow, which ensures we understand WHAT we are building and WHY before deciding HOW to build it. The workflow consists of six phases:
+This skill implements a proven 6-phase AI development workflow, which ensures we understand WHAT we are building and WHY before deciding HOW to build it. The workflow consists of six phases:
 
-1. **Grill Me** â€” AI interviews you relentlessly about your idea, requirements, decisions and assumptions until you reach a shared understanding.
+1. **Grill Me** — AI interviews you relentlessly about your idea, requirements, decisions and assumptions until you reach a shared understanding.
 
-2. **Grill With Docs** â€” Similar to Grill Me, but documents important decisions, creates a glossary and records architecture decisions (ADRs).
+2. **Grill With Docs** — Similar to Grill Me, but documents important decisions, creates a glossary and records architecture decisions (ADRs).
 
-3. **To Spec** â€” Turns the agreed requirements into a structured specification before implementation.
+3. **To Spec** — Turns the agreed requirements into a structured specification before implementation.
 
-4. **To Ticket** â€” Breaks the specification into smaller development tasks that AI agents can execute.
+4. **To Ticket** — Breaks the specification into smaller development tasks that AI agents can execute.
 
-5. **Implement** â€” AI implements the agreed tasks rather than inventing its own interpretation of the system.
+5. **Implement** — AI implements the agreed tasks rather than inventing its own interpretation of the system.
 
-6. **Code Review** â€” Review implementation against requirements, coding standards and potential problems.
+6. **Code Review** — Review implementation against requirements, coding standards and potential problems.
 
 ## When to Use
 
@@ -106,10 +106,10 @@ The workflow uses explicit phase gates to prevent skipping:
 
 | Phase | Gatekeeper | What Happens If Skipped |
 |-------|-----------|------------------------|
-| **Grill Me** | User/Project Lead | Incomplete understanding â†’ build wrong system |
-| **Grill With Docs** | User/Project Lead | No decision trail â†’ hard to maintain/refactor |
-| **To Spec** | User/Product Owner | No single source of truth â†’ scope creep |
-| **To Ticket** | AI (must list all tasks) | AI invents own interpretation â†’ inconsistent code |
+| **Grill Me** | User/Project Lead | Incomplete understanding → build wrong system |
+| **Grill With Docs** | User/Project Lead | No decision trail → hard to maintain/refactor |
+| **To Spec** | User/Product Owner | No single source of truth → scope creep |
+| **To Ticket** | AI (must list all tasks) | AI invents own interpretation → inconsistent code |
 | **Implement** | code-reviewer skill | Quality/deviation issues caught late |
 | **Code Review** | test-master skill | Tests fail / requirements unmet |
 
@@ -154,16 +154,16 @@ The workflow uses explicit phase gates to prevent skipping:
 - **Review-driven**: Implement with review in mind, review against requirements (code-reviewer skill)
 - **Iterative**: The workflow can be repeated as needed for complex projects
 - **Phase gates**: Each phase must be explicitly completed before moving to the next
-  - Grill Me â†’ Grill With Docs â†’ To Spec â†’ To Ticket â†’ Implement â†’ Code Review
+  - Grill Me → Grill With Docs → To Spec → To Ticket → Implement → Code Review
 - **No skipping**: The AI MUST NOT start implementation until To Ticket is complete and tasks are approved
 - **Task-boundary enforcement**: AI implements ONLY tasks defined in To Ticket, NOT its own interpretation
 - **Exit criteria**: Every phase must produce its defined deliverables before the next phase begins
-  - **Grill Me** â†’ User confirms shared understanding of problem, users, and constraints; no unknowns remain that would change the problem definition
-  - **Grill With Docs** â†’ At least one ADR is written, glossary defines all domain terms, and "what we're NOT building" is documented
-  - **To Spec** â†’ Product owner signs off on the SRS; every must-have feature has acceptance criteria; non-functional requirements are measurable
-  - **To Ticket** â†’ Every feature from To Spec has â‰¥1 task; each task has acceptance criteria; task sizes are 1â€“4 hours; dependencies are identified
-  - **Implement** â†’ AI implements ONLY listed tasks; no feature invention; acceptance criteria verified per task
-  - **Code Review** â†’ code-reviewer sign-off; test-master sign-off (tests pass); all acceptance criteria met; security checklists passed
+  - **Grill Me** → User confirms shared understanding of problem, users, and constraints; no unknowns remain that would change the problem definition
+  - **Grill With Docs** → At least one ADR is written, glossary defines all domain terms, and "what we're NOT building" is documented
+  - **To Spec** → Product owner signs off on the SRS; every must-have feature has acceptance criteria; non-functional requirements are measurable
+  - **To Ticket** → Every feature from To Spec has ≥1 task; each task has acceptance criteria; task sizes are 1–4 hours; dependencies are identified
+  - **Implement** → AI implements ONLY listed tasks; no feature invention; acceptance criteria verified per task
+  - **Code Review** → code-reviewer sign-off; test-master sign-off (tests pass); all acceptance criteria met; security checklists passed
 ```
 
 
@@ -219,7 +219,7 @@ STEP 6: Code Review
 
 If at any point the user requests to alter a completed phase:
 
-1. **Grill Me alteration**: Re-run Grill Me phase before any subsequent phase. All prior work in Grill With Docs, To Spec, and To Ticket depends on Grill Me's output â€” changing it requires re-running from that point.
+1. **Grill Me alteration**: Re-run Grill Me phase before any subsequent phase. All prior work in Grill With Docs, To Spec, and To Ticket depends on Grill Me's output — changing it requires re-running from that point.
 
 2. **Grill With Docs alteration**: The AI can add/revise ADRs and glossary entries without re-running Grill Me, as long as the core problem statement (from Grill Me) remains unchanged. If the problem definition itself changes, re-run Grill Me.
 
@@ -236,8 +236,6 @@ When in doubt, ask: "Which phase(s) does this alteration affect, and should we r
 
 ## Knowledge Reference
 
-- Matt Pocock's AI Skills on GitHub
-- Original Grill Me explanation
-- AI Skills with Matt Pocock â€“ The Pragmatic Engineer
+- The "Grill Me" concept and structured AI development skill patterns
 - Architecture Decision Records (ADRs)
 - Software requirements specification (SRS) templates
